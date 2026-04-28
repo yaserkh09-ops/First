@@ -1,0 +1,23 @@
+{
+  "name": "ara-platform",
+  "version": "1.0.0",
+  "description": "ARA — Real-time pharmaceutical inventory visibility platform for the Saudi market",
+  "private": true,
+  "workspaces": [
+    "ara-api",
+    "ara-web",
+    "ara-mobile"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=ara-api",
+    "dev:web": "npm run dev --workspace=ara-web",
+    "build:api": "npm run build --workspace=ara-api",
+    "build:web": "npm run build --workspace=ara-web",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
